@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Архкомплект — поставка, производство и укладка крупноформатной плитки. Работаем с 2008 года.">
+  <title>АРХКОМПЛЕКТ — Крупноформатная плитка</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (order matters) -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- ══════════════════════════════════════════════════════
+       LOADER
+  ══════════════════════════════════════════════════════ -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">АРХКОМПЛЕКТ</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════════ -->
+  <nav id="navbar">
+    <a class="nav-logo" href="#hero">АРХ<span>КОМПЛЕКТ</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">О компании</a></li>
+      <li><a href="#products">Каталог</a></li>
+      <li><a href="#custom">Под заказ</a></li>
+      <li><a href="#gallery">Проекты</a></li>
+      <li><a href="#testimonials">Отзывы</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+    <a class="nav-cta" href="#custom">Заказать</a>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── Mobile Menu ──────────────────────────────────────── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <a class="mm-link" href="#about">О компании</a>
+    <a class="mm-link" href="#products">Каталог</a>
+    <a class="mm-link" href="#custom">Под заказ</a>
+    <a class="mm-link" href="#gallery">Проекты</a>
+    <a class="mm-link" href="#testimonials">Отзывы</a>
+    <a class="mm-link" href="#contacts">Контакты</a>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Крупно&shy;форматная<br>
+        плитка <em>высшего</em><br>
+        класса
+      </h1>
+      <p class="hero-sub">
+        Поставка, производство и профессиональная укладка крупноформатной
+        плитки для жилых и коммерческих объектов. Изготовление на заказ
+        по вашим размерам и дизайну.
+      </p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="#products">Смотреть каталог</a>
+        <a class="btn-outline"  href="#custom">Заказать укладку</a>
+      </div>
+      <div class="hero-geo">
+        <span class="hero-geo-item">🇷🇺 Работаем по всей России</span>
+        <span class="hero-geo-divider">·</span>
+        <span class="hero-geo-item">🇺🇿 Работаем по всему Узбекистану</span>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num" data-count="500">0</div>
+        <div class="stat-label">Объектов сдано</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="16">0</div>
+        <div class="stat-label">Лет опыта</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="98">0</div>
+        <div class="stat-label">% довольных клиентов</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-badge">С 2008 года</div>
+        <div class="stat-label">Профессиональная укладка</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       О КОМПАНИИ
+  ══════════════════════════════════════════════════════ -->
+  <section id="about">
+    <div class="about-img-wrap reveal">
+      <img
+        src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80"
+        alt="Наше производство"
+      >
+      <div class="about-img-frame"></div>
+      <div class="about-img-badge">
+        <div class="num">16</div>
+        <div class="lbl">лет на рынке</div>
+      </div>
+    </div>
+
+    <div>
+      <span class="section-tag reveal">О нас</span>
+      <h2 class="section-title reveal reveal-delay-1">
+        Создаём <strong>безупречные</strong><br>пространства из камня
+      </h2>
+      <p class="section-text reveal reveal-delay-2">
+        Компания «Архкомплект» — один из ведущих поставщиков и укладчиков крупноформатной
+        плитки в регионе. Мы работаем с ведущими европейскими и отечественными производителями,
+        предлагая плитку форматом от 60×60 до 160×320 см.
+      </p>
+      <p class="section-text reveal reveal-delay-2">
+        Наш производственный цех выполняет изготовление плитки на заказ по индивидуальным
+        размерам, узорам и декорам. Мы реализуем проекты любой сложности — от ванных комнат
+        до фасадов торговых центров.
+      </p>
+
+      <div class="features-grid reveal reveal-delay-3">
+        <div class="feature-card">
+          <div class="feature-icon">🏭</div>
+          <div class="feature-title">Производство</div>
+          <div class="feature-desc">Собственный цех изготовления плитки по вашим размерам и дизайну</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📐</div>
+          <div class="feature-title">Проектирование</div>
+          <div class="feature-desc">Разработка раскладки и 3D-визуализация будущего пространства</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔨</div>
+          <div class="feature-title">Укладка</div>
+          <div class="feature-desc">Профессиональный монтаж с гарантией 5 лет на все работы</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <div class="feature-title">Доставка</div>
+          <div class="feature-desc">Быстрая доставка по городу и области. Бережная упаковка</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       КАТАЛОГ
+  ══════════════════════════════════════════════════════ -->
+  <section id="products">
+    <div class="section-header reveal">
+      <div>
+        <span class="section-tag">Каталог продукции</span>
+        <h2 class="section-title">Наши <strong>коллекции</strong></h2>
+      </div>
+      <div class="catalog-tabs">
+        <button class="tab-btn active" data-filter="all">Все</button>
+        <button class="tab-btn" data-filter="marble">Мрамор</button>
+        <button class="tab-btn" data-filter="concrete">Бетон</button>
+        <button class="tab-btn" data-filter="stone">Камень</button>
+      </div>
+    </div>
+
+    <!-- Заполняется через Catalog.render() в catalog.js -->
+    <div class="products-grid" id="productsGrid"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       ПРОИЗВОДСТВО НА ЗАКАЗ
+  ══════════════════════════════════════════════════════ -->
+  <section id="custom">
+    <div class="custom-wrap">
+      <div>
+        <span class="section-tag reveal">Изготовление на заказ</span>
+        <h2 class="section-title reveal reveal-delay-1">
+          Плитка по <strong>вашим</strong> размерам
+        </h2>
+        <p class="section-text reveal reveal-delay-2">
+          Наш производственный цех изготовит плитку любых нестандартных размеров,
+          с авторским декором, нанесённым рисунком или фактурой по вашему дизайну.
+          Идеально для эксклюзивных интерьеров.
+        </p>
+
+        <div class="process-steps" id="steps">
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <div class="step-title">Заявка и консультация</div>
+              <div class="step-desc">Принимаем вашу заявку, обсуждаем задачу, размеры, фактуры и бюджет. Выезд замерщика — бесплатно.</div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <div class="step-title">Дизайн-проект</div>
+              <div class="step-desc">Разрабатываем раскладку плитки и 3D-визуализацию. Согласовываем всё до начала производства.</div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <div class="step-title">Производство</div>
+              <div class="step-desc">Изготавливаем плитку на нашем заводе. Срок производства — от 7 до 21 рабочего дня.</div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <div class="step-title">Доставка и укладка</div>
+              <div class="step-desc">Доставляем и укладываем нашими бригадами с гарантией качества. Финальная приёмка с клиентом.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ЗАЯВКА ФОРМА -->
+      <div class="contact-form-wrap reveal">
+        <div id="formContent">
+          <div class="form-title">Получить расчёт</div>
+          <p class="form-sub">Оставьте заявку — мы свяжемся в течение 30 минут и подготовим смету.</p>
+
+          <div class="form-group">
+            <div class="form-row">
+              <div>
+                <label>Имя *</label>
+                <input type="text" id="fname" placeholder="Александр">
+              </div>
+              <div>
+                <label>Телефон *</label>
+                <input type="tel" id="fphone" placeholder="+7 (___) ___-__-__">
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Тип объекта</label>
+            <select id="ftype">
+              <option value="">Выберите тип</option>
+              <option>Квартира / частный дом</option>
+              <option>Коммерческое помещение</option>
+              <option>Фасад здания</option>
+              <option>Загородный дом / коттедж</option>
+              <option>Другое</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Площадь (м²)</label>
+            <input type="number" id="farea" placeholder="Например: 45">
+          </div>
+          <div class="form-group">
+            <label>Пожелания / комментарий</label>
+            <textarea id="fcomment" placeholder="Опишите вашу задачу — размеры плитки, желаемые материалы, сроки..."></textarea>
+          </div>
+          <button class="form-submit" onclick="submitForm()">Отправить заявку →</button>
+        </div>
+
+        <div class="form-success" id="formSuccess">
+          <div class="checkmark">✦</div>
+          <div class="form-title" style="margin-bottom:10px">Заявка принята!</div>
+          <p class="form-sub">Наш менеджер свяжется с вами в течение 30 минут. Спасибо за обращение!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       ГАЛЕРЕЯ ПРОЕКТОВ
+  ══════════════════════════════════════════════════════ -->
+  <section id="gallery">
+    <div class="section-header reveal">
+      <div>
+        <span class="section-tag">Реализованные объекты</span>
+        <h2 class="section-title">Наши <strong>проекты</strong></h2>
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?w=800&q=80" alt="Проект 1">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=500&q=80" alt="Проект 2">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500&q=80" alt="Проект 3">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?w=500&q=80" alt="Проект 4">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=700&q=80" alt="Проект 5">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1594489428504-5b5e6ca4f9a0?w=500&q=80" alt="Проект 6">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1617791160505-6f00504e3519?w=500&q=80" alt="Проект 7">
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       ОТЗЫВЫ
+  ══════════════════════════════════════════════════════ -->
+  <section id="testimonials">
+    <div style="text-align:center" class="reveal">
+      <span class="section-tag">Отзывы клиентов</span>
+      <h2 class="section-title">Нам <strong>доверяют</strong></h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          «Заказали укладку плитки 120×240 в гостиной. Бригада сработала чисто и в срок.
+          Результат превзошёл ожидания — шов идеальный, плитка легла ровно.»
+        </p>
+        <div class="testimonial-author">
+          <img class="author-avatar" src="https://i.pravatar.cc/100?img=11" alt="Александра">
+          <div>
+            <div class="author-name">Александра Морозова</div>
+            <div class="author-role">Частный клиент · Москва</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          «Обратились за нестандартной плиткой для входной группы ресторана.
+          Изготовили по нашему эскизу, уложили точно в срок. Гости спрашивают — откуда такое покрытие!»
+        </p>
+        <div class="testimonial-author">
+          <img class="author-avatar" src="https://i.pravatar.cc/100?img=33" alt="Дмитрий">
+          <div>
+            <div class="author-name">Дмитрий Волков</div>
+            <div class="author-role">Владелец ресторана · Санкт-Петербург</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          «Сотрудничаем с Архкомплект уже на третьем объекте. Качество неизменно высокое,
+          сроки соблюдаются, менеджер всегда на связи. Лучший подрядчик по плитке.»
+        </p>
+        <div class="testimonial-author">
+          <img class="author-avatar" src="https://i.pravatar.cc/100?img=47" alt="Ирина">
+          <div>
+            <div class="author-name">Ирина Соколова</div>
+            <div class="author-role">Дизайнер интерьеров</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       КОНТАКТЫ
+  ══════════════════════════════════════════════════════ -->
+  <section id="contacts">
+    <div>
+      <span class="section-tag reveal">Контакты</span>
+      <h2 class="section-title reveal reveal-delay-1">
+        Свяжитесь<br>с <strong>нами</strong>
+      </h2>
+      <p class="section-text reveal reveal-delay-2">
+        Проконсультируем, рассчитаем смету и предложим оптимальное решение для вашего проекта.
+      </p>
+
+      <div class="contact-item reveal">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-label">Адрес</div>
+          <div class="contact-val">
+            г. Москва, ул. Промышленная, д. 14, стр. 2<br>
+            Шоурум: пн–пт 9:00–19:00, сб 10:00–17:00
+          </div>
+        </div>
+      </div>
+      <div class="contact-item reveal">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div class="contact-label">Телефон</div>
+          <div class="contact-val">
+            <a href="tel:+74951234567">+7 (495) 123-45-67</a><br>
+            <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-item reveal">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-val">
+            <a href="mailto:info@archkomplekt.ru">info@archkomplekt.ru</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-item reveal">
+        <div class="contact-icon">💬</div>
+        <div>
+          <div class="contact-label">Мессенджеры</div>
+          <div class="contact-val">WhatsApp · Telegram · @archkomplekt</div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <!-- Замените на iframe от Яндекс.Карт или Google Maps -->
+      <div class="map-placeholder reveal">
+        <div class="map-icon">📍</div>
+        <span>Карта — вставьте &lt;iframe&gt; от Яндекс.Карт</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       ФУТЕР
+  ══════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-logo">АРХКОМПЛЕКТ</span>
+        <p class="footer-desc">
+          Поставка, производство и укладка крупноформатной плитки.
+          Работаем по всей России с 2008 года.
+        </p>
+        <div class="footer-social">
+          <a class="social-btn" href="#" title="ВКонтакте">В</a>
+          <a class="social-btn" href="#" title="Telegram">✈</a>
+          <a class="social-btn" href="#" title="WhatsApp">W</a>
+          <a class="social-btn" href="#" title="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Меню</h4>
+        <ul class="footer-links">
+          <li><a href="#about">О компании</a></li>
+          <li><a href="#products">Каталог</a></li>
+          <li><a href="#custom">На заказ</a></li>
+          <li><a href="#gallery">Проекты</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Услуги</h4>
+        <ul class="footer-links">
+          <li><a href="#">Поставка плитки</a></li>
+          <li><a href="#">Производство на заказ</a></li>
+          <li><a href="#">Профессиональная укладка</a></li>
+          <li><a href="#">Дизайн-проект раскладки</a></li>
+          <li><a href="#">Замер и консультация</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+          <li><a href="mailto:info@archkomplekt.ru">info@archkomplekt.ru</a></li>
+          <li><a href="#">Москва, ул. Промышленная, 14</a></li>
+          <li><a href="#">Пн–Пт: 9:00–19:00</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2024 Архкомплект. Все права защищены.</div>
+      <div class="footer-legal">
+        <a href="#">Политика конфиденциальности</a>
+        <a href="#">Соглашение</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
+       МОДАЛЬНОЕ ОКНО (цена)
+  ══════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button class="modal-close" onclick="Modal.close()">✕</button>
+      <div class="modal-title">Узнать цену</div>
+      <p class="modal-sub">Оставьте контакты — менеджер отправит актуальные цены и наличие.</p>
+      <div class="form-group">
+        <div class="form-row">
+          <div>
+            <label>Имя</label>
+            <input type="text" placeholder="Ваше имя">
+          </div>
+          <div>
+            <label>Телефон</label>
+            <input type="tel" placeholder="+7 (___) ___-__-__">
+          </div>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Интересующая коллекция</label>
+        <input type="text" placeholder="Название или описание">
+      </div>
+      <button
+        class="form-submit"
+        onclick="Modal.close(); Admin.toast('✦ Запрос отправлен! Мы свяжемся с вами.')"
+      >
+        Отправить запрос →
+      </button>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       ПЛАВАЮЩАЯ КНОПКА ЗВОНКА
+  ══════════════════════════════════════════════════════ -->
+  <a class="float-cta" href="tel:+74951234567" title="Позвонить нам">📞</a>
+
+  <!-- ══════════════════════════════════════════════════════
+       КНОПКА ОТКРЫТИЯ АДМИН-ПАНЕЛИ
+  ══════════════════════════════════════════════════════ -->
+  <button class="admin-toggle-btn" id="adminToggleBtn" title="Панель управления">⚙️</button>
+
+  <!-- ══════════════════════════════════════════════════════
+       АВТОРИЗАЦИЯ АДМИНА
+  ══════════════════════════════════════════════════════ -->
+  <div class="admin-login-overlay" id="adminLoginOverlay">
+    <div class="admin-login-box">
+      <h2>Панель управления</h2>
+      <p>Введите данные для входа в административную панель</p>
+      <input type="text"     id="adminUser" placeholder="Логин"  autocomplete="off">
+      <input type="password" id="adminPass" placeholder="Пароль">
+      <button class="admin-login-btn" id="adminLoginBtn">Войти →</button>
+      <div class="admin-login-error" id="adminLoginError">Неверный логин или пароль</div>
+      <button class="admin-login-cancel" id="adminLoginCancel">Отмена</button>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       ПАНЕЛЬ АДМИНИСТРАТОРА
+  ══════════════════════════════════════════════════════ -->
+  <div class="admin-panel" id="adminPanel">
+    <div class="admin-panel-header">
+      <div class="admin-panel-title">⚙ Управление <span>Admin</span></div>
+      <button class="admin-close-btn" id="adminCloseBtn">✕</button>
+    </div>
+
+    <div class="admin-body">
+
+      <!-- КАРТОЧКИ ТОВАРОВ -->
+      <div class="admin-section">
+        <div class="admin-section-title">Карточки товаров</div>
+        <div id="adminProductsList"></div>
+      </div>
+
+      <div class="admin-divider"></div>
+
+      <!-- КОНТАКТЫ -->
+      <div class="admin-section">
+        <div class="admin-section-title">Контактная информация</div>
+        <div class="admin-field">
+          <label>Телефон</label>
+          <input type="text" id="sitePhone" value="+7 (495) 123-45-67">
+        </div>
+        <div class="admin-field">
+          <label>Email</label>
+          <input type="text" id="siteEmail" value="info@archkomplekt.ru">
+        </div>
+        <div class="admin-field">
+          <label>Адрес</label>
+          <input type="text" id="siteAddress" value="г. Москва, ул. Промышленная, д. 14">
+        </div>
+        <button class="admin-save-btn" onclick="Admin.saveContacts(this)">
+          Сохранить контакты
+        </button>
+      </div>
+
+      <div class="admin-divider"></div>
+
+      <!-- СТАТИСТИКА -->
+      <div class="admin-section">
+        <div class="admin-section-title">Статистика на главной</div>
+        <div class="admin-field-row">
+          <div class="admin-field">
+            <label>Объектов сдано</label>
+            <input type="number" id="statObjects" value="500">
+          </div>
+          <div class="admin-field">
+            <label>Лет опыта</label>
+            <input type="number" id="statYears" value="16">
+          </div>
+        </div>
+        <div class="admin-field">
+          <label>% довольных клиентов</label>
+          <input type="number" id="statSatisfied" value="98" max="100">
+        </div>
+        <button class="admin-save-btn" onclick="Admin.saveStats(this)">
+          Сохранить статистику
+        </button>
+      </div>
+
+      <div class="admin-divider"></div>
+
+      <!-- ЦВЕТА -->
+      <div class="admin-section">
+        <div class="admin-section-title">Акцентный цвет</div>
+        <div class="color-grid">
+          <div class="color-item">
+            <label>Основной золотой</label>
+            <input type="color" id="colorGold" value="#c9a96e"
+                   oninput="Admin.updateColor('--gold', this.value)">
+          </div>
+          <div class="color-item">
+            <label>Светлый золотой</label>
+            <input type="color" id="colorGoldLight" value="#e8d5a3"
+                   oninput="Admin.updateColor('--gold-light', this.value)">
+          </div>
+          <div class="color-item">
+            <label>Фон страницы</label>
+            <input type="color" id="colorDark" value="#0f0f0f"
+                   oninput="Admin.updateColor('--dark', this.value)">
+          </div>
+          <div class="color-item">
+            <label>Цвет текста</label>
+            <input type="color" id="colorText" value="#e8e4df"
+                   oninput="Admin.updateColor('--text', this.value)">
+          </div>
+        </div>
+        <button class="admin-save-btn" style="margin-top:14px"
+                onclick="Admin.applyColors()">
+          Применить цвета
+        </button>
+      </div>
+
+      <div class="admin-divider"></div>
+
+      <button class="admin-logout-btn" onclick="Admin.logout()">
+        ⬡ Выйти из панели
+      </button>
+
+    </div><!-- /admin-body -->
+  </div><!-- /admin-panel -->
+
+  <!-- TOAST -->
+  <div class="admin-toast" id="adminToast"></div>
+
+  <!-- ══════════════════════════════════════════════════════
+       SCRIPTS — порядок важен!
+  ══════════════════════════════════════════════════════ -->
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
